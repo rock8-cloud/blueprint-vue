@@ -6,3 +6,7 @@ dist
 .eslintcache
 Dockerfile
 .dockerignore
+.env
+.env.*
+*.pem
+*.key
